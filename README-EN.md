@@ -2521,6 +2521,8 @@ TrendRadar provides two independent Docker images, deploy according to your need
 
 1. **Create Project Directory and Config**:
 
+   Before cloning, use Git 2.56.1 or later, a patched maintenance release, or a Git package with your OS vendor's [security backport](https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/). Clone only from repositories you trust.
+
    **Method 1-A: Using git clone (Recommended, Simplest)**
    ```bash
    # Clone project to local
