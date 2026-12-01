@@ -2571,6 +2571,8 @@ TrendRadar 提供两个独立的 Docker 镜像，可根据需求选择部署：
 <summary>👉 点击展开：<strong>Docker 部署完整指南</strong></summary>
 <br>
 
+克隆前，请使用 Git 2.56.1 或更高版本，或使用已包含[安全修复](https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/)的维护版本或系统软件包。请仅从可信来源克隆。
+
 #### 方式一：使用 docker compose（推荐）
 
 1. **创建项目目录和配置**:
