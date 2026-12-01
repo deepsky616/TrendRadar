@@ -32,6 +32,8 @@ AI 分析功能需要读取项目中的新闻数据才能工作。无论你使�
 
 如果你熟悉 Git，可以使用以下命令克隆项目：
 
+克隆前，请使用 Git 2.56.1 或更高版本，或使用已包含[安全修复](https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/)的维护版本或系统软件包。请仅从可信来源克隆。
+
 ```bash
 git clone https://github.com/你的用户名/你的项目名.git
 cd 你的项目名
